@@ -1,0 +1,14 @@
+# Godot editor cache and export output
+.godot/
+release/
+build/
+export_credentials.cfg
+*.translation
+# Local files
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*
